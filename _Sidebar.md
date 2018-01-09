@@ -6,4 +6,4 @@
 
 ### Instructor
 
-Steve Pittard 
+* [Steve Pittard](mailto:wsp@emory.edu) 
