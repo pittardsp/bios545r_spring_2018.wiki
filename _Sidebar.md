@@ -2,7 +2,7 @@
 
 * [Syllabus](Syllabus)
 
-* Schedule
+* [Schedule](Schedule)
 
 ### Instructor
 
