@@ -1,8 +1,8 @@
-## Introduction to R Programming
+### Introduction to R Programming
 
 Syllabus
 Schedule
 
-## Instructor
+### Instructor
 
 Steve Pittard 
