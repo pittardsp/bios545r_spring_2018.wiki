@@ -41,10 +41,13 @@ There is no offical textbook for this course though the following books might be
 * Homework assignments: 80% (4 homeworks)
 * Final exam: 20% (In class, open notes but no email)
 
-* Your work is governed by the [Rollins School of Public Health Honor Code](https://www.sph.emory.edu/rollins-life/enrollment-services/honor-code/index.html). Honor code violations on any submission will be referred to the [The Student Honor and Conduct Standing Council](https://www.sph.emory.edu/rollins-life/enrollment-services/honor-code/index.html). While it is permissible to discuss assignments with other students on a conceptual basis, it is not permissible to develop code collaboratively. This means that all work that you turn in for grading will be your own and will not be the result of copying from other students, (current or former), or from Google search results. 
+## Honor Code
+Your work is governed by the [Rollins School of Public Health Honor Code](https://www.sph.emory.edu/rollins-life/enrollment-services/honor-code/index.html). Honor code violations on any submission will be referred to the [The Student Honor and Conduct Standing Council](https://www.sph.emory.edu/rollins-life/enrollment-services/honor-code/index.html). While it is permissible to discuss assignments with other students on a conceptual basis, it is not permissible to develop code collaboratively. This means that all work that you turn in for grading will be your own and will not be the result of copying from other students, (current or former), or from Google search results. 
 
-If you have an emergency situation (medical or family) that you think will impact your ability to complete an assignment on time or sit for the Final exam then you must report it via email to the instructors and TA of this course as well as to the Melissa Sherrer msherre@emory.edu the Biostatistics ADAP. This email should provide a detailed explanation in support of your request for an exception. The instructor reserves the right to not accept the explanation. 
+## Emergencies 
+
+If you have an emergency situation (medical or family) that you think will impact your ability to complete an assignment on time or sit for the Final exam then you must report it via email to the instructors and TA of this course as well as to the Melissa Sherrer msherre@emory.edu the Biostatistics ADAP. This email should provide a detailed explanation, including physician letters in case of absences due to medical situations, in support of your request for an exception. The instructor reserves the right to not accept the explanation. 
 
 ## Homework Assignments 
 
-* Homework assignments and quizzes are due by the indicated due date. Late submissions are accepted with a penalty of 15% for each day late. Assignments later than three days will not be accepted and a grade of F will be assigned for the assignment. 
+Homework assignments and quizzes are due by the indicated due date. Late submissions are accepted with a penalty of 15% for each day late. Submissions made later than three days from the due date will not be accepted and a grade of F will be assigned for that homework assignment. 
