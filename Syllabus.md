@@ -20,6 +20,7 @@ This class takes place in the Winter/Spring Semester of 2018. The format will be
 | **Instructor**              | Steve Pittard wsp@emory.edu                                   |
 | **TA**                      | Dane Van Domelen dvandom@emory.edu                            |
 | **Class Schedule**          | 01/22/18 - 05/08/18 Mondays  3:00 - 4:50 PM                   |
+|                             |                                                               |
 | **Instructor Office Hours** | Fridays, 1:00-2:00 PM, GCR 366                                |
 | **TA Office Hours**         | TBD                                                           | 
 | **Prerequisites**           | [BIOS 501](http://bit.ly/2CTl9Z5) or permission of instructor |
