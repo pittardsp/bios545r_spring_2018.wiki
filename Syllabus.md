@@ -1,7 +1,5 @@
 # BIOS 545 R - Introduction to R Programming
 
-## Summary
-
 This class is designed to provide an introduction to R and R programming. Upon successful completion of this course, students will be able to:
 
    * Understand the concepts of the R programming language
