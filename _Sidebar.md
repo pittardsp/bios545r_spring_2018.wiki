@@ -1,8 +1,8 @@
 ### Introduction to R Programming
 
-[Syllabus](Syllabus)
+* [Syllabus](Syllabus)
 
-Schedule
+* Schedule
 
 ### Instructor
 
