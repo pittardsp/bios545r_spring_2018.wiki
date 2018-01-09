@@ -27,11 +27,12 @@ This class takes place in the Winter/Spring Semester of 2018. The format will be
 
 ## Textbook
 
-There is no offical textbook for this course though the following books might be helpful. We will also discuss the availability of high quality open source documentation for R so it is recommended that you wait until after the first session before purchasing any books.
+There is no official textbook for this course though the following books might be helpful. We will also discuss the availability of high quality open source documentation for R so it is recommended that you wait until after the first session before purchasing any books.
 
-* [R for Beginners)](https://cran.r-project.org/doc/contrib/Paradis-rdebuts_en.pdf), Paradis, E.
+* [R for Beginners](https://cran.r-project.org/doc/contrib/Paradis-rdebuts_en.pdf), Paradis, E.
 * [A Beginner's Guide to R](http://www.amazon.com/Beginners-Guide-Use-Alain-Zuur/dp/0387938362), Zuur, Ieno, Meesters
 * [Applied Epidemiology Using R](https://tbrieder.org/epidata/course_reading/e_aragon.pdf), Aragon, Thomas
+* [Software for Data Analysis: Programming with R](https://www.amazon.com/Software-Data-Analysis-Programming-Statistics/dp/1441926127), Chambers, John
 
 
 ## Grading
