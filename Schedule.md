@@ -9,8 +9,8 @@
 | 02/12/18 | Lists and Data Frames  | |
 | 02/19/18 | Data Frames and Control Statements  |  |
 | 02/26/18 | Functions Part 1   |            |
-| 03/05/18 | Functions Part 2 and Debugging   |0.0             |
-| 03/12/18 | Spring Break **No Class** | |
+| 03/05/18 | Functions Part 2 and Debugging   |         |
+| 03/12/18 | **Spring Break NO CLASS** | |
 | 03/19/18 | Graphics Part 1 | |
 | 03/26/18 | Graphics Part 2 | |
 | 04/02/18 | Package Development Part 1 | |
