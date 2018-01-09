@@ -40,6 +40,18 @@ There is no official textbook for this course though the following books might b
 * Homework assignments: 80% (4 homeworks)
 * Final exam: 20% (In class, open notes but no email)
 
+## Grade Scale
+
+| Grade    | Meaning   | Quality Points | 
+| ---------|-----------|----------------| 
+| A        | 95-100    |4.0             | 
+| A-       | 90-94.9   |3.7             |  
+| B+       | 85-89.9   |3.3             |
+| B        | 80-84.9   |3.0             |
+| B-       | 75-79.9   |2.7             |
+| C        | 70-74.9   |2.0             |
+| F        | <70       |0.0             |
+
 ## Honor Code
 Your work is governed by the [Rollins School of Public Health Honor Code](https://www.sph.emory.edu/rollins-life/enrollment-services/honor-code/index.html). Honor code violations on any submission will be referred to the [The Student Honor and Conduct Standing Council](https://www.sph.emory.edu/rollins-life/enrollment-services/honor-code/index.html). While it is permissible to discuss assignments with other students on a conceptual basis, it is not permissible to develop code collaboratively. This means that all work that you turn in for grading will be your own and will not be the result of copying from other students, (current or former), or from Google search results. 
 
