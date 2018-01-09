@@ -1,6 +1,6 @@
 ### Introduction to R Programming
 
-Syllabus
+[Syllabus](Syllabus)
 
 Schedule
 
