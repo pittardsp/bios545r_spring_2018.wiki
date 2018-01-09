@@ -49,4 +49,4 @@ If you have an emergency situation (medical or family) that you think will impac
 
 ## Homework Assignments 
 
-Homework assignments and quizzes are due by the indicated due date. Late submissions are accepted with a penalty of 15% for each day late. Submissions made later than three days from the due date will not be accepted and a grade of F will be assigned for that homework assignment. 
+Homework assignments and quizzes are due by the indicated due date. Late submissions are accepted with a penalty of 15% for each day late. Submissions made later than three days from the due date will not be accepted and a grade of F will be given for that homework assignment. 
