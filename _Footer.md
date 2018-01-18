@@ -1,1 +1,1 @@
-Copyright © 2018 Emory University and Steve Pittard - All Rights Reserved
+Copyright © 2018 Steve Pittard - All Rights Reserved
