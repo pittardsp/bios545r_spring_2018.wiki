@@ -22,7 +22,7 @@ This class takes place in the Winter/Spring Semester of 2018. The format will be
 | **Class Schedule**          | 01/22/18 - 05/08/18 Mondays  3:00 - 4:50 PM                   |
 |                             |                                                               |
 | **Instructor Office Hours** | Fridays, 1:00-2:00 PM, GCR 366                                |
-| **TA Office Hours**         | TBD                                                           | 
+| **TA Office Hours**         | Thursdays at 11 a.m.GCR 323                                                           | 
 | **Prerequisites**           | [BIOS 501](http://bit.ly/2CTl9Z5) or permission of instructor |
 
 
