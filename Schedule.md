@@ -3,7 +3,7 @@
 
 | Date     | Topic(s)  | Supplemental | 
 | ---------|-----------|----------------| 
-| 01/22/18 | [Motivations, History, Importing Data](https://github.com/pittardsp/bios545r_spring_2018/blob/master/LECTURES/Week1.1.pdf)  |[R Code] (https://github.com/pittardsp/bios545r_spring_2018/blob/master/LECTURES/Week1.1.R)| 
+| 01/22/18 | [Motivations, History, Importing Data](https://github.com/pittardsp/bios545r_spring_2018/blob/master/LECTURES/Week1.1.pdf) |[R Code(https://github.com/pittardsp/bios545r_spring_2018/blob/master/LECTURES/Week1.1.R)| 
 | 01/29/18 | Variables, Objects, Vectors  |  |  
 | 02/05/18 | Matrices and Factors  | |
 | 02/12/18 | Lists and Data Frames  | |
