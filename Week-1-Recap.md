@@ -37,13 +37,9 @@ vignette("actuar")
 
 One of the cool things about R is that it can easily access data sources on the Internet. For example, let's download a .CSV file that represents the words contained in 8,000 tweets about "coffee". There are two columns with the first being the words and the second being the number of times that particular word shows up across all 8,000 tweets. How do we access this file ? Well in this case I am hosting it on the Github account associated with this class so you can get it as follows:
 
-```
-url <- "http://bimcore.emory.edu"
-read(url)
-```
 
 
-``
+```
 url <- 'https://raw.githubusercontent.com/pittardsp/bios545r_spring_2018/master/SUPPORT/coffee_df.csv'
 coffee_df <- read.table(url)
 
@@ -73,7 +69,7 @@ head(coffee_df,15)
 14    shop  252
 15    love  249
 
-``
+```
 
 ## Word Cloud
 So a better way to represent this information is to create something known as a "word cloud" which is a graphic representation of word frequency counts. As always, humans respond to pictures more than words and numbers. Lucky for us there is a package called *wordcloud* that will help us. You will need to install it because it is not part of the base R installation. So go ahead and do that first. We will also use a package called *RColorBrewer* that will help us generate an attractive color palette which can be used to represent the words. So go ahead and also install that also.
