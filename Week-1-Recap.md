@@ -8,8 +8,14 @@ In the early days of R, (the late 90s), and up until say 2010 there weren't very
 
 ## CRAN and Installing Packages
 
-One of the "selling points" of R relates to the abundance of packages that are available for downloading. Yesterday I think I had mentioned that there we around 6,000 packages in CRAN but when I checked today I saw that the actual number is [somewhere around 10,000](https://rviews.rstudio.com/2017/01/06/10000-cran-packages/) ! I had no idea that the number had grown so significantly but this is all to your advantage because it means that there are lots of neat packages available to you. As a reminder you can easily download and install packages using R Studio by using the Tools -> Install Packages menu item. You could also do this from the console by typing something like:
+One of the "selling points" of R relates to the abundance of packages that are available for downloading. Yesterday I think I had mentioned that there we around 6,000 packages in CRAN but when I checked today I saw that the actual number is [somewhere around 10,000](https://rviews.rstudio.com/2017/01/06/10000-cran-packages/) ! I had no idea that the number had grown so significantly but this is all to your advantage because it means that there are lots of neat packages available to you. As a reminder you can easily download and install packages using R Studio by using the Tools -> Install Packages menu item. You could also do this from the console by typing something like the following which would install the package named "acuar".
 
 `` 
-install.packages("pkgname")
+install.packages("actuar")
+``
+
+After you have installed the package you might want to know more about what is in the package. We talked about how to do that yesterday.
+
+``
+library(help="actuar")
 ``
