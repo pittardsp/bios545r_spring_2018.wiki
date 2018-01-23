@@ -103,7 +103,7 @@ A more subtle observation relates to the idea that word "starbucks" shows up, (t
 I don't think it is particularly mind blowing that people who drink coffee in fact like it - or that they might enjoy drinking it in the morning. Let's look at another example that might be more interesting. Yesterday I  mentioned Katy Perry as an example of someone who might be the subject of a given Tweet especially if she has a new album out. Publicists and record companies care very much about what the public thinks about a recording artist so they invest a lot of time and energy into mining comments. They employ data scientists to do lots of analysis on how an artist is being perceived. I've made a available a data frame containing some words extracted from tweets about Katy Perry. The process to read the file and make a word cloud is quite similar to that above. 
 
 One does not need to know much about Katy Perry to see that many of the individuals who are tweeting about her
-might think that she has had plastic surgery or are perhaps responding to suggestions of such. To make this determination would require more in depth analysis but you get the over point.
+might think that she has had plastic surgery or are perhaps responding to suggestions of such. To make this determination would require more in depth analysis but you get the over all point.
 
 ```
 url <- 'https://raw.githubusercontent.com/pittardsp/bios545r_spring_2018/master/SUPPORT/katy_perry.csv'
