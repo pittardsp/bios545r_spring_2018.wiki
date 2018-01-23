@@ -26,7 +26,7 @@ You could also use the Help function in the lower right pane of RStudio to find 
 library(actuar)
 ``
 
-when downloading a new package it is useful to see if there are "vignettes" available that provide specific examples of how to use the functions available within a given package. For example with respect to the "actuar" package one could type the following at the R Console prompt to see a guided walkthrough of the package. If a vignette is available there will be a web page loaded with the contents. These vignettes can also be access through [the CRAN web page](https://cran.r-project.org/web/packages/actuar/index.html)associated with the package.   
+when downloading a new package it is useful to see if there are "vignettes" available that provide specific examples of how to use the functions available within a given package. For example with respect to the "actuar" package one could type the following at the R Console prompt to see a guided walkthrough of the package. If a vignette is available there will be a web page loaded with the contents. These vignettes can also be access through [the CRAN web page](https://cran.r-project.org/web/packages/actuar/index.html) associated with the package.   
 
 ``
 vignette("actuar")
