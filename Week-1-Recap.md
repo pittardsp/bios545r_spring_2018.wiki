@@ -68,6 +68,7 @@ head(coffee_df,15)
 15    love  249
 ``
 
+## Word Cloud
 So a better way to represent this information is to create something known as a "word cloud" which is a graphic representation of word frequency counts. As always, humans respond to pictures more than words and numbers. Lucky for us there is a package called *wordcloud* that will help us. You will need to install it because it is not part of the base R installation. So go ahead and do that first. We will also use a package called *RColorBrewer* that will help us generate an attractive color palette which can be used to represent the words. So go ahead and also install that also.
 
 ``
