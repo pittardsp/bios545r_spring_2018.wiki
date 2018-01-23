@@ -84,6 +84,6 @@ color_palette <- brewer.pal(4,"Dark2")
 wordcloud(coffee_df$word,coffee_df$freq,max.words = 90,colors = color_palette)
 ```
 
-You should see something like the following:
+You should see something like the following. The larger the word the more significant it is relative to the 8,000 tweets. So you can get some idea about what people are saying about "coffee". Notice that the words "morning" and "like" stick out in a big way which suggests, not so surprisingly, that people like to have coffee in the morning. A more subtle observation relates to the idea that word "starbucks" shows up, (though less significantly than "morning" and "like") which might be encouraging to the Starbucks chain since it appears that people equate "coffee" to "starbucks" - at least for these 8,000 tweets. 
 
 [[https://github.com/pittardsp/bios545r_spring_2018/blob/master/IMG/pic_recap_wordcloud.png|alt=octocat]]
