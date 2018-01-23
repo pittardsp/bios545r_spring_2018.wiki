@@ -97,3 +97,28 @@ You should see something like the following. The larger the word the more signif
 A more subtle observation relates to the idea that word "starbucks" shows up, (though less significantly than "morning" and "like"), which might be encouraging to the Starbucks chain since it appears that people equate "coffee" to "Starbucks" - at least as far as these 8,000 tweets are concerned. This is interesting because what might happen if there were, for example, a negative event at Starbucks - like a food poisoning outbreak or some ongoing negative corporate practice that just came to light ? So perhaps attempting to use Twitter to gauge short term or "for the day" sentiment might be reasonable but perhaps not in the longer term for the simple reason that things can change rapidly.
 
 [[https://github.com/pittardsp/bios545r_spring_2018/blob/master/IMG/pic_recap_wordcloud.png|alt=octocat]]
+
+## Katy Perry 
+
+I don't think it is particularly mind blowing that people who drink coffee in fact like it - or that they might enjoy drinking it in the morning. Let's look at another example. Yesterday I also mentioned Katy Perry as an example of someone who might be the subject of a Tweet especially if she has a new album out. Publicists and record companies care very much about what the public things about a recording artist so they invest a lot of time and energy into mining comments. I've made a available a data frame containing some words extracted from tweets about Katy Perry. The process to make a word cloud is no different than above
+
+```
+url <- 'https://raw.githubusercontent.com/pittardsp/bios545r_spring_2018/master/SUPPORT/katy_perry.csv'
+kp_df <- read.table(url,header=TRUE)
+
+head(kp_df,15)
+
+# Pick 4 colors from the Dark2 color palette
+
+color_palette <- brewer.pal(4,"Dark2") 
+
+# Now draw the wordcloud. We'll plot only the 90 most frequently 
+# occurring terms
+
+wordcloud(kp_df$word,
+          kp_df$freq,
+          max.words = 90,
+          colors = color_palette)
+```
+[[https://github.com/pittardsp/bios545r_spring_2018/blob/master/IMG/pic_wordcloud_kp.png|alt=octocat]]
+
