@@ -25,3 +25,7 @@ You could also use the Help function in the lower right pane of RStudio to find 
 ``
 library(actuar)
 ``
+
+## Accessing Files on the Internet
+
+One of the cool things about R is that it can easily access data soruces on the Internet. 
