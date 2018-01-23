@@ -37,10 +37,10 @@ vignette("actuar")
 
 One of the cool things about R is that it can easily access data sources on the Internet. For example, let's download a .CSV file that represents the words contained in 8,000 tweets about "coffee". There are two columns with the first being the words and the second being the number of times that particular word shows up across all 8,000 tweets. How do we access this file ? Well in this case I am hosting it on the Github account associated with this class so you can get it as follows:
 
-``
+```
 url <- "http://bimcore.emory.edu"
 read(url)
-``
+```
 
 
 ``
