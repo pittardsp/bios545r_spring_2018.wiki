@@ -72,7 +72,7 @@ head(coffee_df,15)
 
 ## Word Cloud
 
-So a better way to represent this information is to create something known as a "word cloud" which is a graphic representation of word frequency counts. As always, humans respond to pictures more than words and numbers. Lucky for us there is a package called *wordcloud* that will help us. You will need to install it because it is not part of the base R installation. So go ahead and do that first. We will also use a package called *RColorBrewer* that will help us generate an attractive color palette which can be used to represent the words. So go ahead and install that also.
+A better way to represent this information is to create something known as a "word cloud" which is a graphic representation of word frequency counts. As always, humans respond to pictures more than words and numbers. Lucky for us there is a package called *wordcloud* that will help us. You will need to install it because it is not part of the base R installation. So go ahead and do that first. We will also use a package called *RColorBrewer* that will help us generate an attractive color palette which can be used to represent the words. So go ahead and install that also.
 
 ```
 # Load the supporting package libraries for later work
@@ -94,6 +94,6 @@ wordcloud(coffee_df$word,
 
 You should see something like the following. The larger the word the more significant it is relative to the 8,000 tweets. So you can get some idea about what people are saying about "coffee". Notice that the words "morning" and "like" stick out in a big way which suggests, not so surprisingly, that people like to have coffee in the morning. 
 
-A more subtle observation relates to the idea that word "starbucks" shows up, (though less significantly than "morning" and "like"), which might be encouraging to the Starbucks chain since it appears that people equate "coffee" to "Starbucks" - at least as far as these 8,000 tweets are concerned. This is interesting because what might happen if there were, for example, a negative event at Starbucks - like a food poisoning outbreak or some ongoing negative corporate practice that just came to light ? Using Twitter to gauge short term or "for the day" sentiment might be reasonable but perhaps not in the longer term for the simple reason that things can change rapidly.
+A more subtle observation relates to the idea that word "starbucks" shows up, (though less significantly than "morning" and "like"), which might be encouraging to the Starbucks chain since it appears that people equate "coffee" to "Starbucks" - at least as far as these 8,000 tweets are concerned. This is interesting because what might happen if there were, for example, a negative event at Starbucks - like a food poisoning outbreak or some ongoing negative corporate practice that just came to light ? So perhaps attempting to use Twitter to gauge short term or "for the day" sentiment might be reasonable but perhaps not in the longer term for the simple reason that things can change rapidly.
 
 [[https://github.com/pittardsp/bios545r_spring_2018/blob/master/IMG/pic_recap_wordcloud.png|alt=octocat]]
