@@ -19,3 +19,9 @@ After you have installed the package you might want to know more about what is i
 ``
 library(help="actuar")
 ``
+
+You could also use the Help function in the lower right pane of RStudio to find this information also. Now, to actually USE the functions within the library one must first load the package contents by using the library function:
+
+``
+library(actuar)
+``
