@@ -36,3 +36,5 @@ vignette("actuar")
 ## Accessing Files on the Internet
 
 One of the cool things about R is that it can easily access data soruces on the Internet. 
+
+![]([[https://github.com/pittardsp/bios545r_spring_2018/blob/master/IMG/pic_recap_wordcloud.png|alt=octocat]])
