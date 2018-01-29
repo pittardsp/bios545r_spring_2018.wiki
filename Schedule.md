@@ -18,7 +18,7 @@
 | 04/16/18 | Aggregation | |
 | 04/23/18 | Statistical Analysis | |
 | 04/30/18 | Git| |
-| 05/07/18 | Final| |
+| 05/07/18 | Final (In class) | |
 
 
 
