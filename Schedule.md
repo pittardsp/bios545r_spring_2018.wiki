@@ -17,8 +17,7 @@
 | 04/09/18 | Package Development Part 2 | |
 | 04/16/18 | Aggregation | |
 | 04/23/18 | Statistical Analysis | |
-| 04/30/18 | Git | |
-| 05/07/18 | Final | |
+| 04/30/18 | Final| |
 
 
 
