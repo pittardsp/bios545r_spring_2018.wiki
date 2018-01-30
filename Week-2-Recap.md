@@ -1,8 +1,3 @@
----
-title: "Week2 Recap"
-output: html_document
----
-
 ## Summary
 
 Much of what I discussed today were the fundamental types you will encounter as part of your work in R: numeric, character, dates, and factors although we didn't get to the latter. Next week we will wrap up the character strings and how one might search though them for patterns and motifs. The star of the show today was the concept of vectors which are a very powerful idea in R and one that you should seek to master. In particular the bracket notation provides a great way to index into a vector and find element values that satisfy some specified criteria. A more involved example might look like the following:
