@@ -148,4 +148,52 @@ element_id sentence_id word_count  sentiment
 
 ```
 
-The way this works is that it creates a sentiment value between 1 and -1 for each sentence in the vector. A value of 1 is very positive and a value of -1 is very negative with a value of 0 being neutral. You can see from the values above that most of the sentences are positive in some way with sentence 5 being neutral. Sentences 4 and 6 are negative. There is a science to how this is all calculated and sentiment analysis represents a fertile area of research. See https://github.com/trinker/sentimentr for more.
+The way this works is that it creates a sentiment value between 1 and -1 for each sentence in the vector. A value of 1 is very positive and a value of -1 is very negative with a value of 0 being neutral. You can see from the values above that most of the sentences are positive in some way with sentence 5 being neutral. Sentences 4 and 6 are negative. There is a science to how this is all calculated and sentiment analysis represents a fertile area of research. See https://github.com/trinker/sentimentr for more. You can install the **sentimentr** package if you like and try out the above example. You could even supply some of your own statements in the form of a character vector. Try using some sarcasm such as something like "Gee Delta Airlines. Thanks so much for losing my bags on my flight from San Francisco". See if the sentiment function detects that this is actually a negative statement.
+
+## Generating sequences and repeating sequences
+
+There are a number of ways to generate sequences of numbers and repetitions of numbers in R. These can be important in simulations of distributions and/or when you need to process elements of a structure in a specific order that might not always be increasing or monotonic. For example consider the following output from the **seq** function. It generates sequences of numbers using an optional incremental value. There might be situations, for example, when one would want to process the 10,20,...,50th elements of a vector or list. Notice also that we can specify fractional increments and we can go from negative to positive or vice versa. We can even move in increments specified by a computed result
+
+```
+seq(10,50,by=10)
+[1] 10 20 30 40 50
+
+seq(-2,2,by=0.5)
+[1] -2.0 -1.5 -1.0 -0.5  0.0  0.5  1.0  1.5  2.0
+
+seq(2,-2,by=-.5)
+[1]  2.0  1.5  1.0  0.5  0.0 -0.5 -1.0 -1.5 -2.0
+
+seq(1,14,by=sqrt(2))
+ [1]  1.000000  2.414214  3.828427  5.242641  6.656854  8.071068  9.485281 10.899495 12.313708
+[10] 13.727922
+```
+
+There is also a function called **rep** which allows us to replicate a vector some number of times or replicate the individual elements of a vector some number of times. It takes a little getting used to but with some practice it becomes easy to see what it is doing. this can be useful to create multipliers for other vectors to create a resulting vector that follows a specific patter that would be difficult to produce otherwise.
+
+```
+# Replicate a vector
+
+# Replicates the vector one time
+
+rep(c(9,12,10))    
+
+# Replicates the vector three times
+
+rep(c(9,12,10),3)  
+
+# Replicates three times but limits output to 10 elements
+
+rep(c(9,12,10),3,length.out=10)  
+
+# Replicates this vector twice
+rep(c(1,-1),2) 
+
+# Replicates the vector twice BUT repeats each element
+# "each" number of times
+
+rep(c(1,-1),2,each=2)
+
+```
+
+In the end you will need to understand these functions when seeking to simulate populations and index into structures according to some interesting sequence. There are ways around this but R has created these functions to help with these situations.
