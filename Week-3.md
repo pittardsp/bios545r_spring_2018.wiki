@@ -14,7 +14,7 @@ Matrices can be thought of as a generalization of vectors. That is, if you have 
 
 ## Character vectors
 
-I discussed **grep** and how it can be used to ease searching for patterns within character vectors. This is important when given data that has lots of categories and factors. Many times you are interested in only a subset of data and being able to search through a lot of data using patterns can accelerate your analysis. I mentioned a couple of web pages that provide cheat sheets for regular expression work. The first one is available (here)[https://www.rstudio.com/wp-content/uploads/2016/09/RegExCheatsheet.pdf] The second one is (here)[http://www.cbs.dtu.dk/courses/27610/regular-expressions-cheat-sheet-v2.pdf] 
+I discussed **grep** and how it can be used to ease searching for patterns within character vectors. This is important when given data that has lots of categories and factors. Many times you are interested in only a subset of data and being able to search through a lot of data using patterns can accelerate your analysis. I mentioned a couple of web pages that provide cheat sheets for regular expression work. The first one is available [here](https://www.rstudio.com/wp-content/uploads/2016/09/RegExCheatsheet.pdf) The second one is [here](http://www.cbs.dtu.dk/courses/27610/regular-expressions-cheat-sheet-v2.pdf)
 
 ## Lists
 
@@ -52,5 +52,5 @@ mylm$effects
 ```
 
 We will look more at lists in several upcoming lectures. You might also look at a 
-(Youtube playlist)[https://www.youtube.com/watch?v=Q1BJzvKWy9c&list=PL905DXZOAgwwj16m6C3ioh6aVKDDrEiiO]
+[Youtube playlist](https://www.youtube.com/watch?v=Q1BJzvKWy9c&list=PL905DXZOAgwwj16m6C3ioh6aVKDDrEiiO)
 where I work through list structures. 
