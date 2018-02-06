@@ -51,5 +51,6 @@ mylm$effects
  9.356676e-01 -2.205753e+00 
 ```
 
-We will look more at lists in several upcoming lectures. You might also look at a (Youtube playlist)[https://www.youtube.com/watch?v=Q1BJzvKWy9c&list=PL905DXZOAgwwj16m6C3ioh6aVKDDrEiiO]
+We will look more at lists in several upcoming lectures. You might also look at a 
+(Youtube playlist)[https://www.youtube.com/watch?v=Q1BJzvKWy9c&list=PL905DXZOAgwwj16m6C3ioh6aVKDDrEiiO]
 where I work through list structures. 
