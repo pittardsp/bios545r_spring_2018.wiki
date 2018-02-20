@@ -118,3 +118,27 @@ for (jj in 1:ncol(mymat)) {
 col_sums
 [1] 441.94 452.01 422.57 487.13
 ```
+
+You need to work through these examples to convince yourself that you know what is going on. It is rare that you have to use two for loops but I thought it important to show you what one looks like. Double for loops usually occur only with matrices. Most other structures (data frames, lists, vectors) require only a single for loop. 
+
+## Always Provide a Useful Result
+
+It's important to provide results of any computation within a usable data structure such as a vector, list, or data frame. For example, consider the following. We create an empty vector to capture the result of the if statement which will be a logical expression (TRUE or FALSE). This way we can use that vector within other expressions. So in the example below we create a logical vector that we can then use as input to the bracket notation in combination with the vector x to find all the even numbers.
+
+```
+set.seed(123)
+x <- round(runif(10,1,20))
+
+logvec <- vector()            # Setup an empty vector
+for (ii in 1:length(x)) {
+  if (x[ii] %% 2 == 0) {
+    logvec[ii] <- TRUE
+  }
+  else {
+    logvec[ii] <- FALSE
+  }
+}
+logvec
+
+x[logvec]
+```
