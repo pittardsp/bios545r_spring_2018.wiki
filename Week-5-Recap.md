@@ -73,6 +73,22 @@ col_sums
 [1] 441.94 452.01 422.57 487.13
 
 ```
+If you wanted to make the index variable even more obvious you could use a word like **column**
+
+```
+# Create a blank vector to hold the sums of each column
+col_sums <- vector()
+
+# Now we loop over the columns
+for (column in 1:ncol(mymat)) {
+   col_sums[column] <- sum(mymat[,column])
+}
+
+col_sums
+[1] 441.94 452.01 422.57 487.13
+
+```
+
 
 ## Compute the Column Sums Without Using the **sum** Function
 
