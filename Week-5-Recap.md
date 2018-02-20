@@ -74,7 +74,7 @@ col_sums
 
 ```
 
-## Compute the sums of the columns without using the **sum** function
+## Compute the Columns Sums Without Using the **sum** Function
 
 I could make this problem harderby forbidding use of the **sum** function in which case we would have to work a little bit harder to solve the problem. As before I would have to create a vector to hold the column sums of the matrix but I would also need an accumulator variable to accumulate the sum of each row. Since we can't use the **sum** function we'll have to loop over the rows in addition to the columns. So for each column of the matrix we have to look at the value of each row in that column so we need two for loops.
 
