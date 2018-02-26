@@ -1,14 +1,9 @@
 ## Summary 
 
-There is an art to writing functions in that the more you do it the better you get.
-I don't know anyone who is good with R (or Python, SAS, MATLAB, etc) who is not also
-good at writing functions. This doesn't mean that the functions you are writing are 
-complex, long, and/or tedious (at times they can be). It's usually the case that functions
-are written to make some aspect of your ongoing work easier. There is no need to keep
-writing the same statements over and over if you can encapsulate the code into a function
-and pass data to it as needed. Better yet you can share the code more easily with your
-colleagues if you have a collection of functions. They can read them into their environment
-and start using them. Better yet you could write a package but that will come later. 
+There is an art to writing functions in that the more you do it the better you get. I don't know anyone who is good with R (or Python, SAS, MATLAB, etc) who is not also good at writing functions. This doesn't mean that the functions you are writing are complex, long, and/or tedious (at times they can be). It's usually the case that functions are written to make some aspect of your ongoing work easier. 
+
+There is no need to keep writing the same statements over and over if you can encapsulate the code into a 
+function and pass data to it as needed. Better yet you can share the code more easily with your colleagues if you have a collection of functions. They can read them into their environment and start using them. Better yet you could write a package but that will come later. 
 
 ## A Specific Example
 
