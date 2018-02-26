@@ -18,6 +18,11 @@ Fahrenheit. A first pass might look something like this:
 
 ```
 cel_to_fahr <- function(temp=0) {
+#
+# cel_to_fahr: A function to convert temp from C to F
+# INPUT:  temp - a single numeric value or vector of temperatures in C
+# OUTPUT: retvec - a vector of C temperatures converted to F
+#
   retvec <- vector()
   for (ii in 1:length(temp)) {
     retvec[ii] <- (temp*1.8) + 32
@@ -52,6 +57,11 @@ One way to fix the problem is:
 
 ```
 cel_to_fahr <- function(temp=0) {
+#
+# cel_to_fahr: A function to convert temp from C to F
+# INPUT:  temp - a single numeric value or vector of temperatures in C
+# OUTPUT: retvec - a vector of C temperatures converted to F
+#
   retvec <- vector()
   for (ii in 1:length(temp)) {
     retvec[ii] <- (temp[ii]*1.8) + 32
@@ -72,6 +82,11 @@ but if we want people to use our function then perhaps we should.
 
 ```
 cel_to_fahr <- function(temp=0) {
+#
+# cel_to_fahr: A function to convert temp from C to F
+# INPUT:  temp - a single numeric value or vector of temperatures in C
+# OUTPUT: retvec - a vector of C temperatures converted to F
+#
   retvec <- vector()
   for (ii in 1:length(temp)) {
     retvec[ii] <- (temp[ii]*1.8) + 32
@@ -94,6 +109,11 @@ a numeric quantity.
 
 ```
 cel_to_fahr <- function(temp=0) {
+#
+# cel_to_fahr: A function to convert temp from C to F
+# INPUT:  temp - a single numeric value or vector of temperatures in C
+# OUTPUT: retvec - a vector of C temperatures converted to F
+#
   if (!is.numeric(temp)) {
     stop("Sorry - I need a numeric value(s) to do my job")
   }
@@ -118,6 +138,12 @@ We would then need an argument to indicate what scale the input temperature is i
 
 ```
 cel_to_fahr <- function(temp=0,scale="c") {
+#
+# cel_to_fahr: A function to convert temp from C to F
+# INPUT:  temp - a single numeric value or vector of temperatures in C
+# .       scale - a "c" or "f" to indicate the scale of "temp"
+# OUTPUT: retvec - a vector of C temperatures converted to F
+#
   if (!is.numeric(temp)) {
     stop("Sorry - I need a numeric value(s) to do my job")
   }
@@ -160,4 +186,6 @@ In the end you are never really done. You have to anticipate all the things some
 could do to the function to mess it up. Usually people are not trying to be mean - it's
 just that they assume that your function will work in all circumstances. So the burden is
 on you to make your code resistant to strange and incorrect input. You also have to 
-look for possible problems in your logic such as that which we just found. 
+look for possible problems in your logic such as that which we just found. So no - you 
+are never really done. It also depends who the code if for. If you are making a package
+then you really need to make sure your functions are robust and resistant to errors. 
